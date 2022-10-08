@@ -1,6 +1,6 @@
-Welcome to the Project-S0l1d1ty wiki!
+# Welcome to the Project-S0l1d1ty wiki!
 
-Problem Statement
+## Problem Statement
 The downside to a centralized ID management means that it is susceptible to a single source of failure. In event that the central ID provider is made unavailable and rendered
 non-recoverable, the central ID provider/agency will not be able to perform trust attestation or authentication of users and devices.
 
