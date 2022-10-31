@@ -1,6 +1,6 @@
 # QuickStart for Using PoC
 - There are a couple of steps to be taken to use our PoC. 
-- For best experience make sure you have git and npm installed
+- For best experience make sure you have git and Node v16.x installed
 
 ## Clone Repo and Install Dependencies
 Clone Repo
