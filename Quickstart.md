@@ -1,4 +1,4 @@
-# QuickStart for Using PoC
+# Introduction
 - There are a couple of steps to be taken to use our PoC. 
 - For best experience make sure you have git and Node v16.x installed
 
