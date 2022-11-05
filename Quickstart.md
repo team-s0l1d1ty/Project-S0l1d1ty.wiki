@@ -5,7 +5,7 @@
 ## Clone Repo and Install Dependencies
 Clone Repo
 ```
-git clone 
+git clone https://github.com/team-s0l1d1ty/Project-S0l1d1ty.git
 ```
 
 Install Dependencies
@@ -15,21 +15,21 @@ npm install -g ts-node
 npm install
 ```
 ## Generate DID and Credentials
-Generate Service Full DID and Credential
+Generate Full DID to be used as Attester
 ```
-npx ts-node <xxx>
-```
-
-Generate Attester Full DID and Credential
-```
-npx ts-node
+npx ts-node generateDid_Attester.ts
 ```
 
-Generate Light DID and Credential
-```
-npx ts-node
-```
 ## Running Attester and Claimer Service
 Navigate to `/Webserver` folder 
 ```
+npx ts-node Backend/server.ts
 ```
+
+## Running Demo Service
+Navigate to `/ServiceServer` folder
+```
+npx ts-node Backend/server.ts
+```
+
+
